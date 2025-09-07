@@ -1,18 +1,10 @@
-## Introduction
-Implemented basic machine learning algorithms in Python using famous package [sklearn](https://scikit-learn.org/stable/).
+# ML-algos
 
-### Problem 1: Perceptron Learning for the Iris Dataset
-- Load iris dataset in sklearn.
-- Merge virginica and versicolor classes. You can show number of data points and categories (using `np.unique`) before and after merge.
-- Segment data into training set and test set.
-- Train a Perceptron on training data.
-- Test on test data.
-- Report training and test error.
+This repository contains Python implementations of fundamental machine learning algorithms using the `scikit-learn` library. The focus is on providing clear, interpretable models and understanding their inner workings.
 
-### Problem 2: Decision Trees as Interpretable Models
-- Reuse loaded dataset from Problem 1.
-- Build a decision tree on the training set.
-- Plot the decision tree.
-- Convert the decision rules into a set of IF-THEN rules.
-- Test the decision tree on test set and report the test error.
+## Overview
 
+The project includes implementations for:
+
+- **Perceptron Learning**: Applied to the Iris dataset, merging the Virginica and Versicolor classes.
+- **Decision Trees**: Building and visualizing decision trees, and converting decision rules into IF-THEN statements.
